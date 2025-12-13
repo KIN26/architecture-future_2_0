@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "sprint12py"
+version = "0.1.0"
+description = ""
+authors = ["zhuykov.nikita2 <zhuykov.nikita2@wb.ru>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.124.4"
+uvicorn = "^0.38.0"
+redis = "^7.1.0"
+pydantic-settings = "^2.12.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
