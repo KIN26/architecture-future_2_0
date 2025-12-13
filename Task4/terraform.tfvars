@@ -1,0 +1,11 @@
+app_name = "fastapi-task4"
+environment = "dev"
+app_version = "1.0.0"
+api_external_port = 8000
+redis_external_port  = 6379
+redis_db = 0
+redis_version  = "7.2"
+network_subnet  = "172.20.0.0/24"
+network_gateway = "172.20.0.1"
+restart_policy = "unless-stopped"
+items_prefix   = "task4"
